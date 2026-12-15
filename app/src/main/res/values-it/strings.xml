@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="clock_name">Orologio di Praga</string>
+    <string name="astro_name">Astrolabio</string>
+    <string name="gleason_name">Mappa di Gleason</string>
+    <string name="calendar_name">Calendario di Fomenko</string>
+    <string name="clock_desc">L\'orologio astronomico di Praga, mosso dal cielo vero</string>
+    <string name="astro_desc">Un astrolabio per il luogo in cui sei</string>
+    <string name="gleason_desc">Giorno, notte, Sole e Luna sulla mappa di Gleason</string>
+    <string name="calendar_desc">13 mesi di 4 settimane, anni dalla Natività del 1152</string>
+</resources>

@@ -1,0 +1,24 @@
+release_source: ./app/build/outputs/apk/release/app-release.apk
+name: Orloj Widgets
+summary: L'orologio di Praga, l'astrolabio, la mappa di Gleason e il calendario di Fomenko come widget per la Home.
+description: |
+  **Orloj Widgets** mette sulla schermata Home quattro widget mossi dal cielo vero, gli stessi dei widget per il desktop Linux.
+
+  - **Orologio di Praga**: il quadrante astronomico con giorno, aurora, crepuscolo e notte, le ore ineguali, l'anello boemo con il 24 al tramonto, lo zodiaco, il Sole e la Luna con la sua fase.
+  - **Astrolabio**: timpano per il luogo in cui sei, rete con l'eclittica e 24 stelle, regola sul Sole.
+  - **Mappa di Gleason**: proiezione azimutale equidistante con notte e crepuscolo, i punti dove Sole e Luna sono allo zenit e il percorso del Sole di oggi.
+  - **Calendario di Fomenko**: 13 mesi di 4 settimane, con gli anni contati dalla Natività del 1152 secondo la Nuova Cronologia di Fomenko e Nosovskij e le sue ricorrenze. Si naviga dal widget: frecce, mesi, tocco su un giorno per i dettagli, pulsante Oggi.
+
+  I widget si ridimensionano e si aggiornano ogni minuto mentre lo schermo è acceso. La posizione serve solo a disegnare astrolabio e mappa, è facoltativa (altrimenti si usa la città del fuso orario) e non viene inviata da nessuna parte. Nessuna pubblicità, nessun account, funziona offline. Codice aperto (MIT).
+
+  ---
+
+  **Orloj Widgets** puts four home-screen widgets driven by the real sky on Android: the Prague astronomical clock, a planispheric astrolabe, Gleason's map, and a 13-month calendar dated by Fomenko and Nosovsky's New Chronology. Offline, no ads, no account, open source (MIT).
+license: MIT
+tags: [widget, astronomy, calendar, clock, offline]
+icon: ./zapstore/icon-512.png
+images:
+  - ./zapstore/shot1.png
+  - ./zapstore/shot2.png
+  - ./zapstore/shot3.png
+  - ./zapstore/shot4.png

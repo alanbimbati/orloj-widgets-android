@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Orloj Widgets</string>
+    <string name="clock_name">Prague clock</string>
+    <string name="astro_name">Astrolabe</string>
+    <string name="gleason_name">Gleason map</string>
+    <string name="calendar_name">Fomenko calendar</string>
+    <string name="clock_desc">The Prague astronomical clock, driven by the real sky</string>
+    <string name="astro_desc">A planispheric astrolabe for your place</string>
+    <string name="gleason_desc">Day, night, Sun and Moon on Gleason\'s map</string>
+    <string name="calendar_desc">13 months of 4 weeks, years from the Nativity of 1152</string>
+</resources>
